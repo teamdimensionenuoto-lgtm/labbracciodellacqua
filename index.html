@@ -1,0 +1,265 @@
+<title>L'Abbraccio dell'Acqua</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="claude:search" content="Pagina di presentazione del corso di formazione CSI L'Abbraccio dell'Acqua sull'acquaticità da 0 a 5 anni. Racconta il progetto, il percorso di 28 ore con qualifica DD001, il programma della giornata, le docenti, le due date con le locandine e una galleria di foto in piscina. Sembra il sito di un evento, con un nastro d'acqua che abbraccia il titolo.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: tenero, luminoso, acqua e famiglie
+   IDEA la locandina del corso: un nastro d'acqua che abbraccia il titolo, tutto il sito ne è la versione estesa
+   PICTURE foto del gruppo in vasca a tutta larghezza con il titolo dentro l'ellisse-nastro, poi tante foto vere
+   COLOUR azzurro vasca, blu profondo, corallo; fondo bianco e schiuma chiara
+   TYPE Pacifico per il titolo, Baloo 2 per date e numeri, Nunito per il testo
+   LAYOUT laptop: foto piena, ellisse in basso a sinistra che sborda; telefono: foto, ellisse sotto, poi le date */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071e2c);--foam:light-dark(#eaf6fa,#0c2c3e);--ink:light-dark(#12263a,#e8f3f8);--soft:light-dark(#3d5468,#a9c3d1);--sea:light-dark(#1f8fb3,#4fb8dc);--deep:light-dark(#0b3d5c,#9fd8ee);--coral:light-dark(#ff671b,#ff7a33);--coral-ink:light-dark(#c64a0c,#ff8f55);--on-coral:#1a1a1a;--line:light-dark(#c9dde6,#1d4258);--card:light-dark(#ffffff,#0b2635)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:var(--sea)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(44px,6vw,88px)}
+.foam{background:var(--foam)}
+h2{font:800 clamp(30px,4vw,44px)/1.08 'Baloo 2',Nunito,sans-serif;color:var(--deep);margin:0 0 14px;letter-spacing:-.01em}
+h3{font:800 23px/1.15 'Baloo 2',Nunito,sans-serif;color:var(--deep);margin:0 0 6px}
+p{margin:0 0 12px}
+.lead{font-size:19px;color:var(--soft);max-width:62ch}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar{display:flex;align-items:center;gap:18px;padding-block:10px}
+.bar img{height:44px;width:auto;background:#fff;border-radius:8px;padding:3px}
+.brand{flex:none;font:400 22px/1 Pacifico,cursive;color:var(--deep);white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.brand img{height:44px;width:auto;display:block}
+nav{display:flex;gap:18px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;padding-block:10px}
+nav a:hover,nav a[aria-current=page]{color:var(--sea)}
+nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--sea)}
+.hero{position:relative}
+.wave{position:absolute;left:0;width:100%;pointer-events:none;display:block}
+.wave.top{top:-1px;height:clamp(44px,6vw,84px)}
+.wave.bot{bottom:-1px;height:clamp(110px,14vw,190px)}
+.wave .fill{fill:var(--bg)}
+.wave .rim{fill:none;stroke:#fff;stroke-width:20;stroke-linecap:round}
+.wave .rib{fill:none;stroke:var(--sea);stroke-width:12;stroke-linecap:round}
+.wave .thin{fill:none;stroke:#9ad5e8;stroke-width:4}
+.hero .loop{z-index:2}
+.hero>img{width:100%;height:clamp(420px,72svh,760px);object-fit:cover;object-position:50% 62%}
+.loop{position:absolute;left:max(5vw,16px);bottom:-74px;width:min(600px,88vw);aspect-ratio:1.8;border-radius:50%;background:var(--foam);border:13px solid var(--sea);box-shadow:0 0 0 8px var(--bg);display:grid;place-items:center;text-align:center}
+.loop h1{margin:0;font:400 clamp(38px,6.2vw,78px)/1.12 Pacifico,cursive;color:var(--deep)}
+.loop h1 span{display:block;color:var(--coral);margin-left:.7em}
+.intro{padding-top:110px}
+.introgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.idea{max-width:900px}
+.big{font-size:clamp(20px,2.2vw,24px);line-height:1.5;color:var(--ink);margin:0 0 14px}
+.big strong{color:var(--deep)}
+h3.sub{font:800 clamp(24px,3vw,32px)/1.1 'Baloo 2',Nunito,sans-serif;color:var(--deep);margin:36px 0 4px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.val{background:var(--foam);border-radius:20px;padding:20px 22px;border-top:5px solid var(--sea);display:flex;flex-direction:column}
+.val:nth-child(3n+2){border-top-color:var(--coral)}
+.val:nth-child(3n){border-top-color:var(--deep)}
+.val h4{font:800 22px/1.15 'Baloo 2',Nunito,sans-serif;color:var(--deep);margin:0 0 6px}
+.val p{margin:0 0 12px;color:var(--soft)}
+.val .vbs{margin:auto 0 0;font-size:14.5px;color:var(--ink);border-top:1px solid var(--line);padding-top:10px}
+.val .vbs b{color:var(--sea)}
+.vbsnote{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;color:var(--soft);max-width:900px}
+.vbsnote a{font-weight:800;color:var(--sea);white-space:nowrap}
+@media(max-width:860px){.vals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vals{grid-template-columns:minmax(0,1fr)}}
+.dates{display:grid;gap:10px}
+.date{display:flex;align-items:center;gap:14px;background:var(--coral);color:var(--on-coral);border-radius:16px;padding:12px 18px;text-decoration:none}
+.date b{font:800 30px/1 'Baloo 2',sans-serif;white-space:nowrap}
+.date span{font-weight:700;line-height:1.25}
+.date small{display:block;font-weight:600;opacity:.92;font-size:14px}
+.date.blue{background:#0b3d5c;color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px}
+.pair img:last-child{margin-top:48px}
+.goals{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.goals li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}
+.goals li::before{content:"";width:22px;height:30px;margin-top:2px;background:var(--sea);border-radius:50% 50% 50% 50%/62% 62% 38% 38%;clip-path:path('M11 0C11 0 0 13 0 19a11 11 0 0 0 22 0C22 13 11 0 11 0Z')}
+.track{display:flex;height:64px;border-radius:999px;overflow:hidden;margin:26px 0 14px;font:800 22px/1 'Baloo 2',sans-serif;color:#fff}
+.track div{display:grid;place-items:center;white-space:nowrap}
+.legend ul{margin:6px 0 0;padding-left:18px}
+.legend li{margin:4px 0}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.legend div{border-top:4px solid;padding-top:10px}
+.legend b{font:800 26px/1.1 'Baloo 2',sans-serif;display:block}
+.qual{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.qual b{font:800 34px/1 'Baloo 2',sans-serif;color:var(--coral-ink)}
+.mods{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.mod img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.mod>div{padding:18px 22px 22px}
+.when{font-weight:800;color:var(--coral-ink);font-size:15px}
+.mod ul{margin:8px 0 0;padding-left:20px;color:var(--soft)}
+.mod li{margin-bottom:4px}
+.people{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:22px}
+.person{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px}
+.ini{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:400 36px/1 Pacifico,cursive;color:#fff;border:6px solid var(--bg);box-shadow:0 0 0 5px var(--sea)}
+.person p{color:var(--soft);margin:0}
+.events{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:24px}
+.event{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:18px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:16px;align-items:start}
+.event img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.ed{font:800 30px/1.05 'Baloo 2',sans-serif;color:var(--deep)}
+.pill{display:inline-block;background:var(--coral);color:var(--on-coral);font:800 18px/1.2 'Baloo 2',sans-serif;border-radius:999px;padding:5px 14px 3px;margin:10px 0 8px}
+.event p{color:var(--soft);font-size:16px;margin:0 0 6px}
+.event a.btn{display:inline-block;margin-top:8px;font-weight:800;text-decoration:none;border:2px solid var(--sea);border-radius:999px;padding:8px 16px}
+.event a.btn.go{background:var(--sea);color:#fff;margin-right:8px}
+.signup{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.signup a{display:block;background:#fff;color:#0b3b5c;text-decoration:none;font-weight:800;border-radius:16px;padding:12px 18px;line-height:1.3}
+.signup a small{display:block;font-weight:600;opacity:.75}
+.who{columns:2 320px;column-gap:40px;padding-left:20px;margin:16px 0 0}
+.who li{margin-bottom:8px;break-inside:avoid}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.tile{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:4/3;text-decoration:none}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.04)}
+.tile span{position:absolute;left:12px;bottom:12px;background:var(--bg);color:var(--deep);font:800 19px/1.1 'Baloo 2',sans-serif;padding:8px 14px 6px;border-radius:999px;box-shadow:0 0 0 3px var(--sea)}
+@media(max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.tile img{transition:none}}
+.gallery{columns:4 220px;column-gap:12px;margin-top:22px}
+.gallery img{width:100%;margin-bottom:12px;border-radius:16px;break-inside:avoid}
+.sign{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--deep);color:var(--bg);border-radius:28px;padding:clamp(22px,4vw,44px)}
+.sign h2{color:var(--bg)}
+.price{font:800 clamp(56px,8vw,88px)/1 'Baloo 2',sans-serif;color:var(--bg)}
+footer{padding-block:28px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer img{height:64px;width:auto;background:#fff;border-radius:8px;padding:4px}
+footer .errea{margin-left:auto;background:none;padding:0;border-radius:4px}
+@media(max-width:860px){.introgrid,.two,.mods,.people,.events,.sign{grid-template-columns:minmax(0,1fr)}.event{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}}
+@media(max-width:600px){.brand{font-size:19px}.brand img{height:36px}.bar{flex-wrap:wrap;row-gap:0;padding-block:8px 0}nav{margin-left:0;width:100%}nav{gap:14px}.hero>img{height:62svh;object-position:58% 60%}.loop{left:50%;transform:translateX(-50%);bottom:-90px;border-width:10px}.intro{padding-top:120px}.legend{grid-template-columns:minmax(0,1fr)}.track{font-size:17px}.event{grid-template-columns:minmax(0,1fr)}.event img{max-width:300px}.person{grid-template-columns:72px 1fr}.ini{width:72px;height:72px;font-size:28px}.pair img:last-child{margin-top:28px}body{font-size:16px}}
+</style>
+
+<header><div class="wrap bar"><a class="brand" href="#" style="text-decoration:none"><img src="logo-vbs.png" alt="ValleBelbo Sport">L'Abbraccio dell'Acqua</a>
+<nav aria-label="Sezioni"><a href="#home">Home</a><a href="#progetto">Il progetto</a><a href="#percorso">Percorso</a><a href="#giornata">La giornata</a><a href="#docenti">Docenti</a><a href="#date">Date</a><a href="#foto">Foto</a><a href="#iscrizioni">Iscrizioni</a></nav></div></header>
+
+<section class="hero">
+<img id="heroimg" src="foto/hero.jpg" alt="Istruttrice che abbraccia una bambina in acqua" style="object-position:50% 62%">
+<svg class="wave top" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 0H1440V36C1240 78 1020 14 780 40S300 72 0 26Z"/><path class="thin" vector-effect="non-scaling-stroke" d="M0 26C300 72 540 66 780 40S1240 78 1440 36"/></svg>
+<svg class="wave bot" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M-20 112C160 60 300 150 520 120S900 40 1120 82S1360 140 1460 96V200H-20Z"/><path class="thin" vector-effect="non-scaling-stroke" d="M-20 92C160 40 300 130 520 100S900 20 1120 62S1360 120 1460 76"/><path class="rim" vector-effect="non-scaling-stroke" d="M-20 112C160 60 300 150 520 120S900 40 1120 82S1360 140 1460 96"/><path class="rib" vector-effect="non-scaling-stroke" d="M-20 112C160 60 300 150 520 120S900 40 1120 82S1360 140 1460 96"/></svg>
+<div class="loop"><h1>L'Abbraccio <span>dell'Acqua</span></h1></div>
+</section>
+
+<section class="band intro" data-page="home"><div class="wrap">
+<div class="idea">
+<p class="big">Da un'idea di <strong>Pino Palumbo</strong> e <strong>Lucia Dante</strong>, la <strong>ValleBelbo Sport</strong>, in collaborazione con il <strong>Comitato CSI di Alessandria Acqui</strong>, organizza un percorso di avvicinamento all'attività acquatica dedicato ai bambini da 0 a 5 anni e a chi li accompagna in acqua: genitori, istruttori, educatori.</p>
+<p class="lead">L'acqua è il primo ambiente che il bambino conosce. Tornarci tra le braccia di un adulto di cui si fida significa imparare a sentire il proprio corpo, a muoversi con gioia e in sicurezza, a stare con gli altri. Per questo il corso non insegna soltanto esercizi: forma persone capaci di accogliere, ascoltare e accompagnare ogni bambino con i suoi tempi.</p>
+</div>
+<h3 class="sub">I valori educativi dell'acqua</h3>
+<p class="lead">Sono gli stessi valori del Progetto educativo ValleBelbo Sport 2024-2028, che mette al centro la cultura dello sport, del nuoto e del benessere per bambini e famiglie.</p>
+<div class="vals"><div class="val"><h4>Fiducia e relazione</h4><p>In acqua il bambino impara a fidarsi: del genitore che lo tiene, dell'istruttore che lo accoglie e poi di sé stesso. Contatto, sguardo e voce diventano il primo linguaggio, e il genitore è una risorsa, non uno spettatore.</p><p class="vbs"><b>Nel progetto VBS</b> · Socializzazione e benessere psico-fisico sono tra i valori dell'associazione.</p></div><div class="val"><h4>Il corpo e i sensi</h4><p>Galleggiare, scivolare, immergersi, sentire il caldo, il fresco e la spinta dell'acqua: ogni esperienza stimola i sensi e lo sviluppo psicomotorio, e costruisce un bagaglio di movimenti ampio che servirà per tutta la vita.</p><p class="vbs"><b>Nel progetto VBS</b> · Salute e benessere, obiettivo 3 dell'Agenda 2030 a cui la società si impegna.</p></div><div class="val"><h4>Sicurezza e gradualità</h4><p>Ogni conquista arriva quando il bambino è pronto, senza forzature. Si impara a stare in acqua in sicurezza un passo alla volta, rispettando i tempi di ciascuno e le scelte della famiglia.</p><p class="vbs"><b>Nel progetto VBS</b> · Sicurezza e apprendimento graduale e personalizzato sono i valori della sezione nuoto.</p></div><div class="val"><h4>Gioco e gioia di imparare</h4><p>Fino a 5 anni si impara giocando: riti, canzoni, percorsi e giochi “tecnici” trasformano ogni obiettivo in una scoperta, e il bambino torna in acqua perché ci sta bene.</p><p class="vbs"><b>Nel progetto VBS</b> · Metodologia ludica e partecipativa, perché «lo sport deve essere divertente!».</p></div><div class="val"><h4>Inclusione</h4><p>In acqua ognuno trova il suo spazio: ogni bambino, ogni famiglia, ogni capacità. L'istruttore adatta la proposta al singolo, perché nessuno resti a bordo vasca.</p><p class="vbs"><b>Nel progetto VBS</b> · Inclusione: accoglienza di tutti, indipendentemente da capacità, provenienza o background.</p></div><div class="val"><h4>Istruttori preparati</h4><p>Lavorare con i più piccoli richiede competenze specifiche: conoscere lo sviluppo, accogliere le emozioni, guidare il genitore. Per questo la ValleBelbo Sport investe nella formazione di chi entra in acqua con loro.</p><p class="vbs"><b>Nel progetto VBS</b> · Qualità: «garantire un servizio di alta qualità, con istruttori qualificati e competenti».</p></div></div>
+<div class="vbsnote"><span>Il percorso porta in acqua, con i più piccoli, la mission della ValleBelbo Sport: attività inclusive, accessibili e di qualità.</span><a href="https://orangym.it/orangym/progetto-educativo-vallebelbo-sport-2024-2028/">Leggi il progetto educativo</a></div>
+</div></section>
+
+<section class="band" data-page="home" style="padding-top:0"><div class="wrap introgrid">
+<div><p class="lead" style="color:var(--deep);font-weight:800;font-size:21px">Accoglienza, sviluppo motorio e dimensione sensoriale da 0 a 5 anni</p>
+<p class="lead">Un corso di formazione CSI per chi accompagna in acqua neonati e bambini fino a 5 anni, con le loro famiglie. Una giornata tra teoria e vasca, un tirocinio vero e la qualifica di Istruttore DD001.</p></div>
+<div class="dates">
+<a class="date" href="#date"><b>17 gen</b><span>Venaria Reale<small>Sportclub Venaria · domenica</small></span></a>
+<a class="date blue" href="#date"><b>14 feb</b><span>Nizza Monferrato<small>Centro Sportivo Orangym · domenica</small></span></a>
+</div></div></section>
+
+<section class="band foam" data-page="home"><div class="wrap">
+<h2>Scopri il corso</h2>
+<div class="tiles">
+<a class="tile" href="#progetto"><img src="foto/n16.jpg" alt="" style="object-position:50% 40%"><span>Il progetto</span></a>
+<a class="tile" href="#percorso"><img src="foto/d3.jpg" alt="" style="object-position:50% 35%"><span>Il percorso: 28 ore</span></a>
+<a class="tile" href="#giornata"><img src="foto/n18.jpg" alt="" style="object-position:50% 45%"><span>La giornata</span></a>
+<a class="tile" href="#docenti"><img src="foto/d2.jpg" alt="" style="object-position:50% 38%"><span>Le docenti</span></a>
+<a class="tile" href="#date"><img src="foto/m11.jpg" alt="" style="object-position:50% 30%"><span>Le date</span></a>
+<a class="tile" href="#foto"><img src="foto/d1.jpg" alt="" style="object-position:50% 40%"><span>In acqua con noi</span></a>
+</div></div></section>
+
+<section class="band intro" data-page="progetto"><div class="wrap two">
+<div><h2>Il progetto</h2>
+<p>In questa fascia d'età l'istruttore non è un erogatore di esercizi: il suo è soprattutto un lavoro di relazione, senza mai perdere di vista l'obiettivo tecnico. Con i più piccoli si lavora attraverso il genitore, che è una risorsa e non un ostacolo.</p>
+<p>Il corso dà gli strumenti per proporre attività adatte all'età, al singolo bambino e alla coppia genitore-bambino, costruendo un rapporto con l'acqua sereno e duraturo.</p>
+<ul class="goals">
+<li>Riconoscere le tappe dello sviluppo psicomotorio da 0 a 5 anni e tradurle in proposte in acqua</li>
+<li>Lavorare attraverso il genitore, conquistandone la fiducia</li>
+<li>Accogliere paura, pianto e fase oppositiva senza negarli</li>
+<li>Strutturare la lezione: accoglienza, rito di apertura, attività, rito di chiusura</li>
+<li>Bilanciare gioco e tecnica con giochi tecnici, percorsi e schemi motori di base</li>
+<li>Stimolare i sensi e l'autonomia verso i livelli successivi della scuola nuoto</li>
+</ul></div>
+<div class="pair"><img src="foto/v1.jpg" alt="Istruttrici e genitori in vasca con un bambino nel salvagente, tra palline colorate"><img src="foto/mano.jpg" alt="La mano di un adulto che stringe quella di un bambino in acqua"></div>
+</div></section>
+
+<section class="band intro" data-page="percorso"><div class="wrap">
+<h2>Il percorso: 28 ore</h2>
+<p class="lead">Una giornata di formazione, poi 16 ore di tirocinio certificate e una tesina da consegnare entro 30 giorni dal corso.</p>
+<div class="track" role="img" aria-label="8 ore di formazione, 16 di tirocinio, 4 di tesina"><div style="width:28.6%;background:var(--coral);color:var(--on-coral)">8 h</div><div style="width:57.1%;background:var(--sea)">16 h</div><div style="width:14.3%;background:var(--deep)">4 h</div></div>
+<div class="legend">
+<div style="border-color:var(--coral)"><b>Formazione</b>4 ore teoriche e 4 ore in acqua, in un'unica giornata.</div>
+<div style="border-color:var(--sea)"><b>Tirocinio · 16 ore</b><ul><li>In una qualsiasi piscina che svolge attività per bambini da 0 a 5 anni, affiancando un istruttore tutor.</li><li>Su entrambe le fasce d'età: <span style="white-space:nowrap">0-36 mesi</span> e <span style="white-space:nowrap">3-5 anni</span>.</li><li>Le 16 ore devono essere certificate dalla piscina in cui si svolge il tirocinio.</li></ul></div>
+<div style="border-color:var(--deep)"><b>Tesina</b><ul><li>Su un titolo assegnato dai docenti, legato all'esperienza di tirocinio.</li><li>Da consegnare entro 30 giorni dal corso frequentato.</li><li>In formato PDF, all'indirizzo email che verrà comunicato durante il corso.</li></ul></div>
+</div>
+<div class="qual"><b>DD001</b><span>Il corso rilascia la qualifica di <strong>Istruttore DD001 – Attività ginnico-motorie acquatiche applicative alle discipline del nuoto</strong>. Il brevetto viene rilasciato entro 7 giorni lavorativi dalla consegna della tesina.</span></div>
+</div></section>
+
+<section class="band intro" data-page="giornata"><div class="wrap">
+<h2>La giornata</h2>
+<p class="lead">Ogni modulo: 2 ore di teoria in aula e 2 ore di pratica in vasca.</p>
+<div class="mods">
+<article class="mod"><img src="foto/mattino.jpg" alt="Una mamma abbraccia il suo bambino in acqua"><div><div class="when">Mattino · 9:00–13:00</div><h3>Il primo abbraccio: l'acqua da 0 a 36 mesi</h3>
+<ul><li>Tappe dello sviluppo da 3 a 36 mesi</li><li>Il genitore come intermediario e risorsa</li><li>Prese, esercizi in movimento, supporti, prime immersioni</li><li>Criticità: pianto, paura dell'estraneo, ansia del genitore</li></ul></div></article>
+<article class="mod"><img src="foto/pomeriggio.jpg" alt="Bambini con le cuffie arancioni sorridono a bordo vasca" style="object-position:50% 35%"><div><div class="when">Pomeriggio · 14:00–18:00</div><h3>Il corpo che scopre l'acqua: 3-5 anni</h3>
+<ul><li>Schemi motori di base e tempi individuali</li><li>Gioco e tecnica: giochi tecnici, percorsi, tuffi</li><li>Gestione del gruppo e delle emozioni</li><li>Traguardi del percorso 0-5 anni e gruppi più avanzati</li></ul></div></article>
+</div></div></section>
+
+<section class="band intro" data-page="docenti"><div class="wrap">
+<h2>Le docenti</h2>
+<p class="lead">Il corso è tenuto da due docenti con anni di esperienza nell'acquaticità per neonati e bambini.</p>
+<div class="people">
+<div class="person"><div class="ini" style="background:var(--coral);color:var(--on-coral)">LR</div><div><h3>Laura Regli</h3><p>Docente con anni di esperienza nell'acquaticità e nell'ambientamento in acqua dei più piccoli.</p></div></div>
+<div class="person"><div class="ini" style="background:var(--sea)">MF</div><div><h3>Monica Fusaro</h3><p>Docente con anni di esperienza nell'acquaticità neonatale e della prima infanzia.</p></div></div>
+</div></div></section>
+
+<section class="band intro" data-page="date"><div class="wrap">
+<h2>Le prime due date</h2>
+<p class="lead">Due edizioni identiche: scegli la data e la sede più comode.</p>
+<div class="events">
+<article class="event"><a href="locandine/venaria%20grande.jpg"><img src="locandine/venaria.jpg" alt="Locandina del 17 gennaio 2027 a Venaria Reale"></a><div><div class="ed">Domenica 17 gennaio 2027</div><span class="pill">Sportclub Venaria</span><p>Via Giuseppe Di Vittorio 18, Venaria Reale (TO)</p><p>9:00–13:00 · 14:00–18:00</p><a class="btn go" href="https://ceaf.csi-net.it/iscrizioni/28746/62be2e5b1c3d6d01b19bafe235cce52a">Iscriviti</a><a class="btn" href="locandine/venaria%20grande.jpg">Apri la locandina</a></div></article>
+<article class="event"><a href="locandine/nizza%20grande.jpg"><img src="locandine/nizza.jpg" alt="Locandina del 14 febbraio 2027 a Nizza Monferrato"></a><div><div class="ed">Domenica 14 febbraio 2027</div><span class="pill">Centro Sportivo Orangym</span><p>Piscina Gianni Palumbo, Via Mario Tacca 119/A, Nizza Monferrato (AT)</p><p>9:00–13:00 · 14:00–18:00</p><a class="btn go" href="https://ceaf.csi-net.it/iscrizioni/28747/c3c22c85b56a2cbe05ecf76fb1c70cd1">Iscriviti</a><a class="btn" href="locandine/nizza%20grande.jpg">Apri la locandina</a></div></article>
+</div></div></section>
+
+<section class="band foam" data-page="progetto"><div class="wrap">
+<h2>Per chi è</h2>
+<ul class="who">
+<li>Istruttori e allievi istruttori di nuoto, tecnici di federazioni ed enti di promozione sportiva</li>
+<li>Laureati e laureandi in Scienze motorie e sportive</li>
+<li>Educatori di nidi, micronidi, sezioni primavera e centri per bambini e famiglie</li>
+<li>Insegnanti della scuola dell'infanzia, anche di sostegno</li>
+<li>Educatori professionali socio-pedagogici e socio-sanitari</li>
+<li>Infermieri pediatrici, ostetriche, terapisti della neuro e psicomotricità dell'età evolutiva</li>
+</ul></div></section>
+
+<section class="band intro" data-page="foto"><div class="wrap">
+<h2>In acqua con noi</h2>
+<div class="gallery" id="gal"></div>
+</div></section>
+
+<section class="band intro" data-page="iscrizioni"><div class="wrap"><div class="sign">
+<div><h2>Iscrizioni</h2><p>Quota di partecipazione 110 €, più 10 € di tesseramento CSI per chi non è già tesserato.</p><p style="opacity:.85">L'iscrizione si fa online sul portale del CSI. Scegli l'edizione:</p><div class="signup"><a href="https://ceaf.csi-net.it/iscrizioni/28746/62be2e5b1c3d6d01b19bafe235cce52a">Iscriviti: 17 gennaio 2027, Venaria Reale<small>Sportclub Venaria, Via Giuseppe Di Vittorio 18</small></a><a href="https://ceaf.csi-net.it/iscrizioni/28747/c3c22c85b56a2cbe05ecf76fb1c70cd1">Iscriviti: 14 febbraio 2027, Nizza Monferrato<small>Piscina Gianni Palumbo, Via Mario Tacca 119/A</small></a></div></div>
+<div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap"><img src="logo-csi.png" alt="CSI Comitato di Alessandria" style="height:110px;width:auto;background:#fff;border-radius:14px;padding:8px"><div class="price">110 €</div></div>
+</div></div></section>
+
+<footer><div class="wrap"><img src="logo-csi.png" alt="CSI Comitato di Alessandria"><span>L'Abbraccio dell'Acqua · Corso di formazione CSI Comitato di Alessandria · Qualifica Istruttore DD001</span><img class="errea" src="logo-errea.png" alt="Erreà Play Asti"></div></footer>
+
+<script>
+{
+const fotos=[["n18","Genitori e neonati tra le palline colorate in vasca"],["q01","Abbraccio in acqua tra istruttrice e bimbo"],["m02","Bimbo in acqua tra le palline con mamma e papà"],["d1","Bambino sorridente con la cuffia verde tra i tubi galleggianti"],["p08","Istruttrice in acqua pronta per la lezione"],["n03","Tre istruttrici sorridenti in vasca"],["m04","Bimbo con la linguaccia e il papà in acqua"],["q02","Istruttrice e bimbo sul tappeto con le palline"],["d2","Istruttrice abbracciata da una bambina in acqua"],["n16","Mamma e bimbo con la palla in acqua"],["v2","Istruttrici e genitori in cerchio intorno a un bambino nel salvagente"],["p10","Bambini seduti a bordo vasca con i tubi galleggianti"],["m06","Istruttrice sorridente con un bimbo in vasca"],["n05","Genitori seduti a bordo vasca con i bambini"],["q04","Istruttrice con i bambini tra i tubi colorati"],["g01","Istruttrice gioca con un bambino in acqua"],["n20","Gioco di gruppo con il tubo galleggiante e le palline"],["m08","Bimbo con la palla azzurra in braccio al papà"],["p12","Bimbo con la cuffia blu che scivola in acqua"],["g12","Bambini con le cuffie seduti sulla panchina"],["n09","Bimba sorretta in acqua"],["q05","Bimbo che ride tra i tubi con l'istruttrice"],["g02","Istruttrice con due bambini e un tubo galleggiante"],["m09","Coppie genitore-bambino che giocano in vasca"],["n14","Bimbo in acqua tra le braccia del papà"],["p13","Bimbo nel salvagente con la cuffia gialla"],["g05","Bambino con occhialini e tubo verde"],["n11","Bimbo a bordo vasca tra mamma e papà"],["q06","Bimbo che ride e saluta dal tubo galleggiante"],["m10","Mamma, papà e bimba con la palla arancione"],["v3","Gruppo in vasca piccola tra palline colorate"],["p14","Bimba che si appoggia ai tubi galleggianti"],["n17","Mamma con la bimba e il ciuccio in acqua"],["g10","Bambina che fa un cuore con le mani"],["m11","Bimba che alza il braccio tra mamma e papà"],["q07","Bimba che solleva i tubi sopra la testa"],["n19","Istruttrice e coppie genitore-bambino in vasca"],["d3","Bambino a carponi su un percorso galleggiante, con la mano dell'istruttrice vicina"],["p15","Bimbo con occhialini e tubo giallo"],["n15","Bimbo con la cuffia verde accompagnato in acqua"],["m12","Papà con il neonato in acqua"],["g06","Istruttrice e bambina in acqua"],["q09","Bambini seduti a bordo vasca che sorridono"],["n13","Genitori e neonati seduti sul bordo"],["g03","Bambini con le cuffie colorate e i galleggianti"],["p16","Bimba che nuota con il tubo rosa"],["m14","Bimbo nell'accappatoio con la mano dipinta di verde"],["n02","Cuffia della scuola nuoto VBS"],["g04","Bambini sorridenti seduti in fila a bordo vasca"],["q11","Bimbo che ride tra gli spruzzi"],["n01","La piscina vuota prima della lezione"],["m17","L'impronta di un piedino sul cartoncino"],["p19","Bimbo a bordo vasca con la cuffia gialla e bianca"],["g11","Istruttrice e bambino con un tubo giallo"],["d4","Bambino con la cuffia blu a bordo vasca"],["q12","Bambini che nuotano con i tubi gialli"],["g15","Genitori in cerchio con i bambini piccoli"],["m18","Bimbo con la manina dipinta di blu"],["g09","Bambini sui tubi galleggianti"],["p20","Percorso galleggiante con il tunnel"],["v4","Istruttrice gioca con un bambino nel salvagente"],["g13","I piedini di un bambino sul bordo vasca"],["q13","Bimbo che scivola sul tubo blu"],["m19","Neonato avvolto nell'asciugamano dopo l'acqua"],["d5","Bambino che ride con la mano colorata"],["g08","Bambina con la cuffia rossa nel salvagente"],["q14","Bimba che ride con i tubi galleggianti"],["g14","Istruttrice e bambini in piscina"],["m20","Il piedino dipinto di giallo per l'impronta"],["q15","Mani nel colore per le impronte"],["g07","Bambini in fila che fanno il cuore con le mani"],["g16","Bambini su un tappeto galleggiante in vasca"]];
+const pages={home:["hero.jpg","50% 62%","Istruttrice che abbraccia una bambina in acqua"],progetto:["hero.jpg","50% 62%","Istruttrice che abbraccia una bambina in acqua"],percorso:["d3.jpg","50% 35%","Bambino a carponi su un percorso galleggiante"],giornata:["n18.jpg","50% 45%","Genitori e neonati tra le palline colorate in vasca"],docenti:["d2.jpg","50% 40%","Istruttrice abbracciata da una bambina in acqua"],date:["m11.jpg","50% 30%","Bimba che alza il braccio tra mamma e papà"],foto:["d1.jpg","50% 38%","Bambino sorridente con la cuffia verde tra i tubi galleggianti"],iscrizioni:["q14.jpg","50% 45%","Bimba che ride con i tubi galleggianti"]};
+const secs=[...document.querySelectorAll('[data-page]')],links=[...document.querySelectorAll('nav a')],hi=document.getElementById('heroimg');
+function show(){const k=location.hash.slice(1);const p=pages[k]?k:'home';const [img,pos,alt]=pages[p];
+secs.forEach(x=>x.hidden=x.dataset.page!==p);
+hi.src='foto/'+img;hi.alt=alt;hi.style.objectPosition=pos;
+links.forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+window.scrollTo({top:0,behavior:'instant'});}
+addEventListener('hashchange',show);show();
+document.getElementById('gal').innerHTML=fotos.map(([f,a])=>`<img src="foto/${f}.jpg" alt="${a}">`).join('');
+}
+</script>
